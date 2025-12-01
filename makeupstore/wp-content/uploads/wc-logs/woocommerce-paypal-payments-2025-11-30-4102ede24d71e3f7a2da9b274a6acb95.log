@@ -1,0 +1,240 @@
+2025-11-30T03:07:15+00:00 DEBUG #1231 - [New Request] POST /makeupstore/wp-json/wc-admin/settings/payments/providers
+2025-11-30T03:07:15+00:00 DEBUG #1231 - Webhook lock acquired for 'register'.
+2025-11-30T03:07:15+00:00 DEBUG #1231 - Webhook operation 'register' started.
+2025-11-30T03:07:16+00:00 DEBUG #1231 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:07:16+00:00 ERROR #1231 - Failed to delete webhooks: [Error] Not Found
+2025-11-30T03:07:16+00:00 INFO #1231 - Webhooks deleted.
+2025-11-30T03:07:17+00:00 DEBUG #1231 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/localhost\/makeupstore\/wp-json\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:07:17+00:00 ERROR #1231 - Failed to subscribe webhooks: [Error] Not Found
+2025-11-30T03:07:17+00:00 DEBUG #1231 - Webhook lock released for 'register'.
+2025-11-30T03:07:34+00:00 DEBUG #7312 - [New Request] GET /makeupstore/wp-admin/admin.php
+2025-11-30T03:07:34+00:00 DEBUG #7312 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:07:34+00:00 WARNING #7312 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2025-11-30T03:07:41+00:00 DEBUG #7332 - [New Request] GET /makeupstore/wp-json/wc/v3/wc_paypal/webhooks
+2025-11-30T03:07:41+00:00 DEBUG #7332 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:08:40+00:00 DEBUG #8750 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:08:40+00:00 INFO #8750 - Generating onboarding URL for: production-express_checkout-
+2025-11-30T03:08:41+00:00 DEBUG #8750 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost\/makeupstore\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiJjZWNkNDczY2EyYzAxMjcwY2I2ZjQzYjNkOWViMTA1MCJ9","return_url_description":"Volver a tu tienda.","show_add_credit_card":false},"products":["PPCP","ADVANCED_VAULTING"],"capabilities":["PAYPAL_WALLET_VAULTING_ADVANCED"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: ebaefca0d1133
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+
+2025-11-30T03:08:46+00:00 DEBUG #3979 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:08:46+00:00 DEBUG #3979 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:08:46+00:00 INFO #3979 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:08:46+00:00 DEBUG #8822 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:08:46+00:00 DEBUG #8822 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:08:46+00:00 INFO #8822 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:19:06+00:00 DEBUG #1836 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2025-11-30T03:19:06+00:00 INFO #1836 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAyziMtbo9nE5CJUysb88mkWnghetPJ49GNNmsecyfWNLEunI-U2yr8lo18sbaAAKJoutU8dImyhSSETA","auth_code":"C21AAPHB2R2rEkA9ZrDrGJsnS3cQgBefxJalXXR5jof6vizligLW1CHWPeAH-CCY2seF-2ki29rh2qO0DE7lNG3I1a6rpw-Pw","use_sandbox":false}
+2025-11-30T03:29:21+00:00 DEBUG #3190 - [New Request] GET /makeupstore/wp-json/wc/v3/wc_paypal/webhooks
+2025-11-30T03:29:21+00:00 DEBUG #3190 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:29:24+00:00 DEBUG #2239 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:29:24+00:00 DEBUG #2239 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:29:24+00:00 INFO #2239 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:29:30+00:00 DEBUG #8151 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:29:30+00:00 DEBUG #8151 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:29:30+00:00 INFO #8151 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:29:30+00:00 DEBUG #1491 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:29:30+00:00 DEBUG #1491 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:29:30+00:00 INFO #1491 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:33:29+00:00 DEBUG #1302 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2025-11-30T03:33:29+00:00 INFO #1302 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAA0L489-5nKKKX5-1MUGgNAzqxE2kBalhCcrZMLLz00wuan8caI3u6GTqpVEv96e-z0HbGG3O9qdfOZrs","auth_code":"C21AAMgcDHVlbW51sPwVeZn5hDjpPUXV-GnZ4Eajw5hF3Dlx9TrsfTeIz8xkEOQzdJE33DN1Q68JymaxJDtTvTMvxtOd36klg","use_sandbox":false}
+2025-11-30T03:36:12+00:00 DEBUG #5831 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2025-11-30T03:36:12+00:00 INFO #5831 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAA0L489-5nKKKX5-1MUGgNAzqxE2kBalhCcrZMLLz00wuan8caI3u6GTqpVEv96e-z0HbGG3O9qdfOZrs","auth_code":"C21AAMgcDHVlbW51sPwVeZn5hDjpPUXV-GnZ4Eajw5hF3Dlx9TrsfTeIz8xkEOQzdJE33DN1Q68JymaxJDtTvTMvxtOd36klg","use_sandbox":false}
+2025-11-30T03:36:15+00:00 DEBUG #6426 - [New Request] GET /makeupstore/wp-admin/admin.php
+2025-11-30T03:36:15+00:00 DEBUG #6426 - Validating onboarding ppcpToken: ey...A1MCJ9
+2025-11-30T03:36:15+00:00 INFO #6426 - Validated onboarding ppcpToken: ey...A1MCJ9
+2025-11-30T03:36:15+00:00 INFO #6426 - Extracting connection data from request...
+2025-11-30T03:36:15+00:00 INFO #6426 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"M2B4HXJYPJJ8J","merchant_email":"john.mustaine06@gmail.com","seller_type":"business"}
+2025-11-30T03:36:15+00:00 INFO #6426 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAA0L489-5nKKKX5-1MUGgNAzqxE2kBalhCcrZMLLz00wuan8caI3u6GTqpVEv96e-z0HbGG3O9qdfOZrs"}
+2025-11-30T03:36:16+00:00 DEBUG #6426 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: 10477ccd9a31e
+Response: Array
+(
+    [code] => 401
+    [message] => Unauthorized
+)
+
+Response Body: {"error":"invalid_authz_code","error_description":"Authorization code has expired"}
+
+2025-11-30T03:36:16+00:00 WARNING #6426 - No se ha encontrado ningún token. CONTEXT: {"args":{"method":"POST","headers":{"Authorization":"Basic QkFBMEw0ODktNW5LS0tYNS0xTVVHZ05BenF4RTJrQmFsaENjclpNTEx6MDB3dWFuOGNhSTN1NkdUcXBWRXY5NmUtejBIYkdHM085cWRmT1pyczo="},"body":{"grant_type":"authorization_code","code":"C21AAMgcDHVlbW51sPwVeZn5hDjpPUXV-GnZ4Eajw5hF3Dlx9TrsfTeIz8xkEOQzdJE33DN1Q68JymaxJDtTvTMvxtOd36klg","code_verifier":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}},"response":{"headers":{},"body":"{"error":"invalid_authz_code","error_description":"Authorization code has expired"}","response":{"code":401,"message":"Unauthorized"},"cookies":[{"name":"l7_az","value":"ccg14.slc","expires":1764475576,"path":"/","domain":"paypal.com","port":null,"host_only":false},{"name":"__cf_bm","value":"KjoMyp2rnGyf1XIXr0GDzds6tS1CZQjO8IatWmDjluE-1764473776.4930115-1.0.1.1-lT__1afSs56R6hscaNuIptUfLQDirGFiIFURYaIB_ay4iaLroycYW5fwe4SDSKcSA4S4UrW5JTAZ1iCBTTYPkHydy8EU4B0c_mgmMKThDNO368aQDjFg8xJWitsLDKZ7","expires":1764475576,"path":"/","domain":"api-m.paypal.com","port":null,"host_only":false}],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2025-11-30T03:36:16+00:00 ERROR #6426 - Failed to complete authentication: No se ha encontrado ningún token.
+2025-11-30T03:36:23+00:00 DEBUG #1015 - [New Request] GET /makeupstore/wp-json/wc/v3/wc_paypal/webhooks
+2025-11-30T03:36:23+00:00 DEBUG #1015 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:36:26+00:00 DEBUG #2616 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:36:26+00:00 INFO #2616 - Generating onboarding URL for: production-express_checkout-
+2025-11-30T03:36:27+00:00 DEBUG #2616 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost\/makeupstore\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiIxMDUwODc4Y2I3ZDJiMTQ1MjIxNmNmOTBkZmU0MGFmYiJ9","return_url_description":"Volver a tu tienda.","show_add_credit_card":false},"products":["PPCP","ADVANCED_VAULTING"],"capabilities":["PAYPAL_WALLET_VAULTING_ADVANCED"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: 8858b1340b1b4
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+
+2025-11-30T03:36:35+00:00 DEBUG #2597 - [New Request] GET /makeupstore/wp-json/wc/v3/wc_paypal/webhooks
+2025-11-30T03:36:35+00:00 DEBUG #2597 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:36:38+00:00 DEBUG #9346 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:36:38+00:00 DEBUG #9346 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:36:38+00:00 INFO #9346 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:36:47+00:00 DEBUG #3043 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:36:47+00:00 DEBUG #3043 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:36:47+00:00 INFO #3043 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:36:47+00:00 DEBUG #5057 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:36:47+00:00 DEBUG #5057 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:36:47+00:00 INFO #5057 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:37:37+00:00 DEBUG #6054 - [New Request] GET /makeupstore/wp-json/wc/v3/wc_paypal/webhooks
+2025-11-30T03:37:37+00:00 DEBUG #6054 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:37:40+00:00 DEBUG #1192 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:37:40+00:00 DEBUG #1192 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:37:40+00:00 INFO #1192 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:39:00+00:00 DEBUG #7796 - [New Request] GET /makeupstore/wp-json/wc/v3/wc_paypal/webhooks
+2025-11-30T03:39:00+00:00 DEBUG #7796 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:39:02+00:00 DEBUG #6003 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:39:02+00:00 DEBUG #6003 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:39:02+00:00 INFO #6003 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:39:07+00:00 DEBUG #2993 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:39:07+00:00 DEBUG #2993 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:39:07+00:00 INFO #2993 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:39:07+00:00 DEBUG #3340 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/login_link
+2025-11-30T03:39:07+00:00 DEBUG #3340 - Loaded onboarding URL from cache: production-express_checkout-
+2025-11-30T03:39:07+00:00 INFO #3340 - Using cached onboarding URL for: production-express_checkout-
+2025-11-30T03:40:17+00:00 DEBUG #8064 - [New Request] POST /makeupstore/wp-json/wc/v3/wc_paypal/authenticate/oauth
+2025-11-30T03:40:17+00:00 INFO #8064 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAA4rkQkz3HHqkQuNih40yY66IEzsS7-BCOMFdgIRWbEtFBDdqaEMpe5BY3oa3Zbhhjs5AxQDOj4iHUDFk","auth_code":"C21AAPu1hePgohDuJdZ5pehrU64xtPH_wdB7wZZZz5QHkyjSR3IigB8oQqlp5QU4QW8f_PuFvDJsq5cHFJJH18daOZgmo-_MQ","use_sandbox":false}
+2025-11-30T03:40:18+00:00 DEBUG #2236 - [New Request] GET /makeupstore/wp-admin/admin.php
+2025-11-30T03:40:18+00:00 DEBUG #2236 - Validating onboarding ppcpToken: ey...FmYiJ9
+2025-11-30T03:40:18+00:00 INFO #2236 - Validated onboarding ppcpToken: ey...FmYiJ9
+2025-11-30T03:40:18+00:00 INFO #2236 - Extracting connection data from request...
+2025-11-30T03:40:18+00:00 INFO #2236 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"M2B4HXJYPJJ8J","merchant_email":"john.mustaine06@gmail.com","seller_type":"business"}
+2025-11-30T03:40:18+00:00 INFO #2236 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAA4rkQkz3HHqkQuNih40yY66IEzsS7-BCOMFdgIRWbEtFBDdqaEMpe5BY3oa3Zbhhjs5AxQDOj4iHUDFk"}
+2025-11-30T03:40:19+00:00 DEBUG #2236 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: 84e542df970a0
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+
+2025-11-30T03:40:19+00:00 DEBUG #2236 - GET https://api-m.paypal.com/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/credentials/
+Response Debug ID: 9e06124da6ba7
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+
+2025-11-30T03:40:19+00:00 INFO #2236 - Updating connection details CONTEXT: {"is_sandbox":false,"client_id":"BAA4rkQkz3HHqkQuNih40yY66IEzsS7-BCOMFdgIRWbEtFBDdqaEMpe5BY3oa3Zbhhjs5AxQDOj4iHUDFk","client_secret":"EFzyLpa8uGz-V9w40vBl6IxpYgueMqBEIW8cRd4pMk1QQvvCTS8V_kiS8Arir9oaqzh1yN02ldu-gh6w","merchant_id":"M2B4HXJYPJJ8J","merchant_email":"john.mustaine06@gmail.com","merchant_country":"","seller_type":"business"}
+2025-11-30T03:40:19+00:00 INFO #2236 - Merchant successfully connected to PayPal
+2025-11-30T03:40:19+00:00 INFO #2236 - Calling internal REST endpoint [http://localhost/makeupstore/wp-json/wc/v3/wc_paypal/common/seller-account]
+2025-11-30T03:40:24+00:00 DEBUG #2236 - Finished internal REST call [http://localhost/makeupstore/wp-json/wc/v3/wc_paypal/common/seller-account]
+2025-11-30T03:40:24+00:00 ERROR #2236 - Internal REST error CONTEXT: {"response":{"errors":{"http_request_failed":["cURL error 28: Operation timed out after 5009 milliseconds with 0 bytes received"]},"error_data":[]}}
+2025-11-30T03:40:24+00:00 WARNING #2236 - Failed to enrich merchant details: Internal REST error CONTEXT: {"reason":"Internal REST error","details":null}
+2025-11-30T03:40:24+00:00 INFO #2236 - Flushing API caches...
+2025-11-30T03:40:24+00:00 INFO #2236 - Merchant connected, complete onboarding and set defaults.
+2025-11-30T03:40:25+00:00 DEBUG #2236 - Webhook lock acquired for 'register'.
+2025-11-30T03:40:25+00:00 DEBUG #2236 - Webhook operation 'register' started.
+2025-11-30T03:40:25+00:00 DEBUG #2236 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:40:25+00:00 ERROR #2236 - Failed to delete webhooks: [Error] Not Found
+2025-11-30T03:40:25+00:00 INFO #2236 - Webhooks deleted.
+2025-11-30T03:40:26+00:00 DEBUG #2236 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/localhost\/makeupstore\/wp-json\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+
+2025-11-30T03:40:26+00:00 ERROR #2236 - Failed to subscribe webhooks: [Error] Not Found
+2025-11-30T03:40:26+00:00 DEBUG #2236 - Webhook lock released for 'register'.
